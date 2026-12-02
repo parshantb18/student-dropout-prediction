@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+student_dropout_dataset_v3.csv
+*.docx
+*.pdf
+*.pptx
+*.zip
